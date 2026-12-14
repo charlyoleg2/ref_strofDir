@@ -1,5 +1,5 @@
-strof directory
-===============
+ref-strofDir
+============
 
 
 Presentation
@@ -13,7 +13,7 @@ Getting started
 
 ```shell
 #npm create strof@latest
-#cd strofDir
+#cd ref-strofDir
 npm install
 vim data/rep_contacts.txt
 vim strof_config.js
